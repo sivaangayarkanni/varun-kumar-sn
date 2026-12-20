@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Varun Kumar S N - Cloud & DevOps Engineer Portfolio</title>
+<meta name="description" content="Portfolio of Varun Kumar S N, Aspiring Cloud & DevOps Engineer. CI/CD, AWS, Docker, Kubernetes, Terraform and backend APIs." />
+<meta property="og:title" content="Varun Kumar S N - Aspiring Cloud & DevOps Engineer" />
+<meta property="og:description" content="Projects, internships, skills and achievements of Varun Kumar S N." />
+<meta name="theme-color" content="#f5f1ec" />
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="preload" href="assets/fonts/clash-500.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav-wrap" id="top">
+  <nav class="nav container" aria-label="Primary">
+    <a class="brand" href="#top" aria-label="Varun Kumar S N - home">
+      <span class="brand-mark">VK</span>
+      <span class="brand-name">Varun Kumar S N</span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#achievements">Achievements</a>
+      <a class="btn btn-gradient nav-cta" href="#contact">Get in Touch <span class="arrow">↗</span></a>
+    </div>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <canvas id="heroCanvas" aria-hidden="true"></canvas>
+  <div class="hero-marquee" aria-hidden="true">
+    <div class="mq mq-1"><div class="mq-track">
+      <span>Aspiring Cloud &amp; DevOps Engineer</span><span class="dot">✦</span>
+      <span>Building Reliable CI/CD Pipelines</span><span class="dot">✦</span>
+      <span>Aspiring Cloud &amp; DevOps Engineer</span><span class="dot">✦</span>
+      <span>Building Reliable CI/CD Pipelines</span><span class="dot">✦</span>
+    </div></div>
+    <div class="mq mq-2"><div class="mq-track reverse">
+      <span>Shipping Scalable Cloud-Native Apps</span><span class="dot">✦</span>
+      <span>Automating Deployments on AWS</span><span class="dot">✦</span>
+      <span>Shipping Scalable Cloud-Native Apps</span><span class="dot">✦</span>
+      <span>Automating Deployments on AWS</span><span class="dot">✦</span>
+    </div></div>
+  </div>
+
+  <div class="hero-center">
+    <div class="portrait" aria-label="Varun Kumar S N portrait">
+      <div class="portrait-ring"></div>
+      <div class="portrait-core portrait-photo">
+        <picture>
+          <source type="image/webp" srcset="assets/varun-portrait-400.webp 400w, assets/varun-portrait.webp 800w" sizes="(max-width: 809px) 237px, 311px" />
+          <img src="assets/varun-portrait.jpg" alt="Portrait of Varun Kumar S N" width="800" height="800" decoding="async" fetchpriority="high" />
+        </picture>
+      </div>
+      <div class="orbit o1"><img src="assets/icons/aws.svg" alt="" /></div>
+      <div class="orbit o2"><img src="assets/icons/docker.svg" alt="" /></div>
+      <div class="orbit o3"><img src="assets/icons/kubernetes.svg" alt="" /></div>
+      <div class="orbit o4"><img src="assets/icons/terraform.svg" alt="" /></div>
+    </div>
+  </div>
+
+  <h1 class="sr-only">Varun Kumar S N - Aspiring Cloud &amp; DevOps Engineer</h1>
+  <div class="hero-fade"></div>
+  <div class="hero-bottom container">
+    <div class="hero-intro reveal">
+      <span class="pill"><span class="pulse"></span> Open to Cloud &amp; DevOps internships</span>
+      <p>Hi, I'm <strong>Varun Kumar S N</strong>, a Computer and Communication Engineering student at Sri Eshwar College of Engineering who builds CI/CD pipelines, containerized services and backend APIs.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gradient" href="#projects">View Projects <span class="arrow">↗</span></a>
+        <a class="btn btn-light" href="assets/Varun_Kumar_S_N_Resume.pdf" target="_blank" rel="noopener">Download Resume</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TECH STRIP ============ -->
+<section class="trusted">
+  <div class="container">
+    <h2 class="trusted-title reveal">Technologies I Work With</h2>
+  </div>
+  <div class="logo-marquee reveal" aria-label="Technologies">
+    <div class="logo-track" id="logoTrack"></div>
+  </div>
+
+  <div class="container">
+    <div class="stats reveal">
+      <div class="stat"><div class="stat-num"><span data-count="4">0</span></div><div class="stat-label">Projects Built</div></div>
+      <div class="stat"><div class="stat-num"><span data-count="2">0</span></div><div class="stat-label">Internships Completed</div></div>
+      <div class="stat"><div class="stat-num"><span data-count="4">0</span></div><div class="stat-label">Hackathon &amp; Competition Wins</div></div>
+      <div class="stat"><div class="stat-num"><span data-count="4">0</span></div><div class="stat-label">Certifications Earned</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHAT I DO ============ -->
+<section class="section" id="about">
+  <div class="container">
+    <h2 class="section-title center reveal">What I Bring to a Team</h2>
+    <div class="do-grid">
+      <article class="do-card reveal">
+        <span class="do-num">01</span>
+        <h3>Cloud &amp; DevOps</h3>
+        <p>CI/CD pipelines with GitHub Actions, containerized services on Docker and Kubernetes, and infrastructure on AWS.</p>
+        <div class="do-visual v-devops" aria-hidden="true">
+          <div class="pipe">
+            <div class="pipe-step"><i></i>Commit</div><div class="pipe-line"></div>
+            <div class="pipe-step"><i></i>Build</div><div class="pipe-line"></div>
+            <div class="pipe-step"><i></i>Test</div><div class="pipe-line"></div>
+            <div class="pipe-step ok"><i></i>Deploy</div>
+          </div>
+          <div class="term"><span>$</span> kubectl rollout status deploy/api <b>✓</b></div>
+        </div>
+      </article>
+      <article class="do-card reveal">
+        <span class="do-num">02</span>
+        <h3>Backend &amp; APIs</h3>
+        <p>REST APIs with Python, FastAPI and Node.js, secured with JWT role-based access and backed by PostgreSQL.</p>
+        <div class="do-visual v-api" aria-hidden="true">
+          <div class="code">
+            <div><em>@app</em>.get(<q>"/health"</q>)</div>
+            <div><b>def</b> health():</div>
+            <div class="ind"><b>return</b> {<q>"status"</q>: <q>"ok"</q>}</div>
+            <div class="resp">200 OK · 42ms</div>
+          </div>
+        </div>
+      </article>
+      <article class="do-card reveal">
+        <span class="do-num">03</span>
+        <h3>AI-Powered Apps</h3>
+        <p>Generative AI features with Google Gemini and ML services with FastAPI, XGBoost and LSTM, served in real time.</p>
+        <div class="do-visual v-ai" aria-hidden="true">
+          <div class="chat c-user">Plan my study week for cloud certification</div>
+          <div class="chat c-bot"><span>✦</span> Here's a 7-day pathway with daily goals…</div>
+          <div class="chips"><span>Gemini</span><span>FastAPI</span><span>WebSocket</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="section" id="skills">
+  <div class="container">
+    <h2 class="section-title reveal">Core Skills &amp; Expertise</h2>
+    <div class="skill-stack">
+      <article class="skill-card reveal">
+        <div class="skill-info">
+          <h3>Cloud &amp; DevOps</h3>
+          <p>Building and automating deployments across environments, from CI/CD pipelines to containers and infrastructure as code.</p>
+          <div class="tags"><span>AWS EC2</span><span>S3</span><span>IAM</span><span>VPC</span><span>RDS</span><span>Lambda</span><span>Docker</span><span>Kubernetes</span><span>Terraform</span><span>GitHub Actions</span><span>CI/CD</span></div>
+        </div>
+        <div class="skill-visual sv-1" aria-hidden="true">
+          <div class="icon-cloud">
+            <img src="assets/icons/aws.svg" alt="" /><img src="assets/icons/docker.svg" alt="" /><img src="assets/icons/kubernetes.svg" alt="" />
+            <img src="assets/icons/terraform.svg" alt="" /><img src="assets/icons/githubactions.svg" alt="" /><img src="assets/icons/git.svg" alt="" />
+          </div>
+        </div>
+      </article>
+
+      <article class="skill-card reveal">
+        <div class="skill-info">
+          <h3>Backend &amp; APIs</h3>
+          <p>Designing REST APIs and full-stack backends that are fast, tested and secure.</p>
+          <div class="tags"><span>Python</span><span>FastAPI</span><span>Node.js / Express</span><span>PostgreSQL</span><span>JWT</span><span>pytest</span></div>
+        </div>
+        <div class="skill-visual sv-2" aria-hidden="true">
+          <div class="icon-cloud">
+            <img src="assets/icons/python.svg" alt="" /><img src="assets/icons/fastapi.svg" alt="" /><img src="assets/icons/nodedotjs.svg" alt="" />
+            <img src="assets/icons/postgresql.svg" alt="" /><img src="assets/icons/react.svg" alt="" /><img src="assets/icons/typescript.svg" alt="" />
+          </div>
+        </div>
+      </article>
+
+      <article class="skill-card reveal">
+        <div class="skill-info">
+          <h3>Monitoring, GitOps &amp; Networking <small class="learning">Learning</small></h3>
+          <p>Currently deepening observability, GitOps delivery and core networking fundamentals.</p>
+          <div class="tags"><span>Prometheus</span><span>Grafana</span><span>ArgoCD</span><span>Helm</span><span>TCP/IP</span><span>DNS</span><span>Load Balancing</span><span>SSH</span></div>
+        </div>
+        <div class="skill-visual sv-3" aria-hidden="true">
+          <div class="monitor">
+            <div class="mon-head"><img src="assets/icons/grafana.svg" alt="" /><img src="assets/icons/prometheus.svg" alt="" /><span>service latency</span></div>
+            <svg viewBox="0 0 300 110" preserveAspectRatio="none"><polyline points="0,80 30,70 60,75 90,50 120,60 150,35 180,45 210,30 240,40 270,20 300,28" fill="none" stroke="#fff" stroke-width="3"/><polyline points="0,95 30,90 60,92 90,85 120,88 150,80 180,84 210,76 240,80 270,72 300,75" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="2"/></svg>
+          </div>
+        </div>
+      </article>
+
+      <article class="skill-card reveal">
+        <div class="skill-info">
+          <h3>Technical &amp; Professional</h3>
+          <p>Strong programming foundations with a reliability mindset around service objectives and incident handling.</p>
+          <div class="tags"><span>Python</span><span>Java</span><span>Git</span><span>Linux (Ubuntu / CentOS)</span><span>Data Structures &amp; Algorithms</span><span>SLI / SLO / SLA</span><span>Incident Response &amp; RCA</span><span>Communication</span></div>
+        </div>
+        <div class="skill-visual sv-4" aria-hidden="true">
+          <div class="term big">
+            <div class="term-bar"><i></i><i></i><i></i></div>
+            <div><span>$</span> git push origin main</div>
+            <div class="muted">→ GitHub Actions: build ✓ test ✓</div>
+            <div><span>$</span> docker compose up -d</div>
+            <div class="muted">→ 3 services healthy</div>
+            <div><span>$</span> <i class="caret"></i></div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="section projects" id="projects">
+  <div class="container">
+    <h2 class="section-title center reveal">Selected Projects</h2>
+    <div class="proj-grid">
+
+      <article class="proj p-lg reveal">
+        <div class="proj-visual pv-1" aria-hidden="true">
+          <div class="mock-window">
+            <div class="mw-bar"><i></i><i></i><i></i><span>smart-scheduler</span></div>
+            <div class="mw-body">
+              <div class="mw-side"><b></b><b></b><b></b><b></b></div>
+              <div class="mw-main">
+                <div class="mw-title">Your learning pathway</div>
+                <div class="mw-row"><span class="chk">✓</span> Week 1 · Cloud fundamentals</div>
+                <div class="mw-row"><span class="chk">✓</span> Week 2 · AWS core services</div>
+                <div class="mw-row"><span class="chk"></span> Week 3 · CI/CD with GitHub Actions</div>
+                <div class="mw-chat">✦ Ask me anything about your plan</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="proj-meta">
+          <div class="proj-head"><h3>Smart Scheduler</h3><span class="proj-date">Oct 2025</span></div>
+          <p class="proj-sub">AI Learning &amp; Study Planner</p>
+          <p>A live generative AI app on Google Gemini that produces learning pathways, certification recommendations, study plans and multi-turn chat, with the API key kept safe behind a Vercel serverless <code>/api/gemini</code> proxy.</p>
+          <div class="tags small"><span>Google Gemini API</span><span>TypeScript</span><span>React</span><span>Vite</span><span>Vercel Serverless</span></div>
+          <div class="proj-links">
+            <a class="btn btn-dark sm" href="https://smart-scheduler-varun.vercel.app/" target="_blank" rel="noopener">Live Demo <span class="arrow">↗</span></a>
+            <a class="btn btn-outline sm" href="https://github.com/VarunKumar-005/smart-scheduler" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="proj p-sm reveal">
+        <div class="proj-visual pv-2" aria-hidden="true">
+          <svg class="eeg" viewBox="0 0 240 90" preserveAspectRatio="none"><path d="M0 45 L20 45 L28 20 L36 70 L44 45 L70 45 L78 30 L86 60 L94 45 L120 45 L128 12 L136 78 L144 45 L170 45 L178 28 L186 62 L194 45 L240 45" fill="none" stroke="#1e1a1c" stroke-width="2.5"/></svg>
+          <div class="state-pills"><span>Focused</span><span class="on">Relaxed</span><span>Drowsy</span></div>
+        </div>
+        <div class="proj-meta">
+          <div class="proj-head"><h3>NeuroBright</h3><span class="proj-date">June 2026</span></div>
+          <p class="proj-sub">Neuroadaptive Learning Platform</p>
+          <p>A 7-stage Python ML pipeline classifying 3 brain states via FastAPI + WebSocket, containerized on Docker + Kubernetes with zero-downtime rolling updates.</p>
+          <div class="tags small"><span>Python</span><span>EEGNet</span><span>FastAPI</span><span>Docker</span><span>Kubernetes</span><span>React</span></div>
+          <div class="proj-links"><a class="btn btn-outline sm" href="https://github.com/VarunKumar-005/NeuroBright_Project" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </div>
+      </article>
+
+      <article class="proj p-sm reveal">
+        <div class="proj-visual pv-3" aria-hidden="true">
+          <div class="risk">
+            <div class="risk-top"><span>Risk forecast</span><b>Low</b></div>
+            <div class="bars"><i style="height:40%"></i><i style="height:62%"></i><i style="height:48%"></i><i style="height:75%"></i><i style="height:55%"></i><i style="height:35%"></i><i style="height:44%"></i></div>
+            <div class="risk-bot"><span>Cache hit</span><b>&lt; 200ms</b></div>
+          </div>
+        </div>
+        <div class="proj-meta">
+          <div class="proj-head"><h3>PayMigo</h3><span class="proj-date">May 2026</span></div>
+          <p class="proj-sub">Gig Worker Protection Platform</p>
+          <p>Python FastAPI ML APIs for risk forecasting, premium pricing and fraud/GPS-spoof detection, with containerized XGBoost/LSTM microservices handling 1,000+ requests/day.</p>
+          <div class="tags small"><span>FastAPI</span><span>XGBoost</span><span>Node.js</span><span>PostgreSQL</span><span>Valkey</span><span>Docker</span></div>
+          <div class="proj-links"><a class="btn btn-outline sm" href="https://github.com/VarunKumar-005/Paymigo_Gikavaach" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </div>
+      </article>
+
+      <article class="proj p-lg reveal">
+        <div class="proj-visual pv-4" aria-hidden="true">
+          <div class="mock-window light">
+            <div class="mw-bar"><i></i><i></i><i></i><span>pytest · 40 passed</span></div>
+            <div class="tests">
+              <div><span class="ok">PASSED</span> test_login_jwt_roles</div>
+              <div><span class="ok">PASSED</span> test_role_hierarchy</div>
+              <div><span class="ok">PASSED</span> test_marks_entry</div>
+              <div><span class="ok">PASSED</span> test_co_attainment</div>
+            </div>
+          </div>
+        </div>
+        <div class="proj-meta">
+          <div class="proj-head"><h3>Student Grade Report</h3><span class="proj-date">Dec 2024</span></div>
+          <p class="proj-sub">Student Mark Attainment System</p>
+          <p>A FastAPI + Pydantic REST API on Neon serverless PostgreSQL with JWT role-based access and a CO attainment engine, covered by 40 pytest tests.</p>
+          <div class="tags small"><span>Python</span><span>FastAPI</span><span>Neon PostgreSQL</span><span>JWT</span><span>bcrypt</span><span>pytest</span></div>
+          <div class="proj-links"><a class="btn btn-outline sm" href="https://github.com/VarunKumar-005/Student_Grade_Report" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="section" id="experience">
+  <div class="container">
+    <h2 class="section-title center reveal">Experience</h2>
+    <div class="exp-wrap reveal">
+      <article class="exp exp-light">
+        <div class="exp-top"><span class="exp-kind">Summer Intern · DevOps</span><span class="exp-date">Apr 2026</span></div>
+        <h3>VSphere Technologies</h3>
+        <p class="exp-loc">Bengaluru</p>
+        <ul class="checks">
+          <li>Built CI/CD pipelines with GitHub Actions across 3+ environments, cutting manual release effort by ~40%.</li>
+          <li>Containerized services on AWS compute services and CloudWatch monitoring, cutting setup time ~50% and MTTD ~30%.</li>
+        </ul>
+        <div class="tags"><span>GitHub Actions</span><span>AWS</span><span>CloudWatch</span><span>Docker</span></div>
+      </article>
+      <div class="exp-dark">
+        <article class="exp">
+          <div class="exp-top"><span class="exp-kind">Winter Intern · Full-Stack / Backend Automation</span><span class="exp-date">Dec 2025</span></div>
+          <h3>Rempex Technologies</h3>
+          <ul class="checks light">
+            <li>Engineered a full-stack MERN e-commerce app serving 100+ concurrent test users.</li>
+            <li>Built REST APIs, cutting response time ~25%.</li>
+          </ul>
+          <div class="tags dark"><span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span><span>REST APIs</span></div>
+        </article>
+        <div class="exp-cta">
+          <p>Looking for a Cloud &amp; DevOps intern?</p>
+          <a class="btn btn-light" href="mailto:varunkumar.sn2024cce@sece.ac.in">Email Me <span class="arrow">↗</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section class="section" id="education">
+  <div class="container">
+    <h2 class="section-title center reveal">Education Journey</h2>
+    <div class="edu">
+      <article class="edu-card edu-grad reveal">
+        <span class="edu-year">2024 – 2028</span>
+        <div class="edu-body">
+          <div class="edu-icon">🎓</div>
+          <h3>B.E. Computer and Communication Engineering</h3>
+          <p>Sri Eshwar College of Engineering</p>
+          <div class="edu-score">CGPA: 7.5</div>
+        </div>
+      </article>
+      <svg class="edu-path p1" viewBox="0 0 200 80" aria-hidden="true"><path d="M10 5 C 10 50, 60 40, 100 40 C 150 40, 190 40, 190 75" fill="none" stroke="#1e1a1c" stroke-opacity=".45" stroke-width="1.5" stroke-dasharray="5 6"/><path d="M184 68 L190 76 L196 68" fill="none" stroke="#1e1a1c" stroke-opacity=".45" stroke-width="1.5"/></svg>
+      <article class="edu-card reveal">
+        <span class="edu-year alt">2023 – 2024</span>
+        <div class="edu-body">
+          <div class="edu-icon dark">📘</div>
+          <h3>HSC</h3>
+          <p>Saraswathi Ramachandran Vidyalaya Matric Hr. Sec. School</p>
+          <div class="edu-score">79.8%</div>
+        </div>
+      </article>
+      <svg class="edu-path p2" viewBox="0 0 200 80" aria-hidden="true"><path d="M190 5 C 190 50, 140 40, 100 40 C 50 40, 10 40, 10 75" fill="none" stroke="#1e1a1c" stroke-opacity=".45" stroke-width="1.5" stroke-dasharray="5 6"/><path d="M4 68 L10 76 L16 68" fill="none" stroke="#1e1a1c" stroke-opacity=".45" stroke-width="1.5"/></svg>
+      <article class="edu-card reveal">
+        <span class="edu-year alt">2021 – 2022</span>
+        <div class="edu-body">
+          <div class="edu-icon dark">📗</div>
+          <h3>SSLC</h3>
+          <p>Saraswathi Ramachandran Vidyalaya Matric Hr. Sec. School</p>
+          <div class="edu-score">77.2%</div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACHIEVEMENTS ============ -->
+<section class="section" id="achievements">
+  <div class="container">
+    <h2 class="section-title center reveal">Leadership &amp; Achievements</h2>
+    <div class="ach-card reveal">
+      <div class="ach-visual" id="achVisual" aria-hidden="true"><span class="trophy">🏆</span><span class="ach-rank" id="achRank">Winner</span></div>
+      <div class="ach-body">
+        <div class="quote-mark">”</div>
+        <div class="ach-slides" id="achSlides">
+          <div class="ach-slide active" data-rank="Winner" data-icon="🏆">
+            <h3>Build-A-Thon Winner 2026</h3>
+            <p>A 36-hour online hackathon hosted by Unstop (Unison Community).</p>
+          </div>
+          <div class="ach-slide" data-rank="First Prize" data-icon="🥇">
+            <h3>First Prize, PALS Thinkathon</h3>
+            <p>IIT Madras · Dec 2025</p>
+          </div>
+          <div class="ach-slide" data-rank="Third Prize" data-icon="🥉">
+            <h3>Third Prize, Freshathon Competition</h3>
+            <p>Among 1,200+ competitors · Sri Eshwar College of Engineering · Apr 2024</p>
+          </div>
+          <div class="ach-slide" data-rank="Runner-up" data-icon="🥈">
+            <h3>Prompt Battle 2025</h3>
+            <p>Runner-up in a prompt engineering hackathon.</p>
+          </div>
+        </div>
+        <div class="ach-nav">
+          <button id="achPrev" aria-label="Previous achievement">←</button>
+          <div class="ach-dots" id="achDots"></div>
+          <button id="achNext" aria-label="Next achievement">→</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CERTIFICATIONS ============ -->
+<section class="section" id="certifications">
+  <div class="container narrow">
+    <h2 class="section-title center reveal">Certifications</h2>
+    <div class="certs">
+      <div class="cert reveal"><div class="cert-badge">01</div><div><h3>Decoding DevOps: Complete DevOps Learning Path Foundations</h3></div></div>
+      <div class="cert reveal"><div class="cert-badge">02</div><div><h3>AWS Cloud Practitioner</h3></div></div>
+      <div class="cert reveal"><div class="cert-badge">03</div><div><h3>Design Thinking – A Primer <span>(NPTEL)</span></h3></div><a class="cert-link" href="https://drive.google.com/file/d/1hBl4OHu-G5-C4PZU6uy5GfkGtntmt_0x/view?usp=sharing" target="_blank" rel="noopener">View Certificate ↗</a></div>
+      <div class="cert reveal"><div class="cert-badge">04</div><div><h3>Understanding Incubation and Entrepreneurship <span>(NPTEL)</span></h3></div><a class="cert-link" href="https://drive.google.com/file/d/158tOsVl3FaDtIpAmbQGMM52EIm8NI8xT/view?usp=sharing" target="_blank" rel="noopener">View Certificate ↗</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT + FOOTER ============ -->
+<section class="contact-wrap" id="contact">
+  <div class="container">
+    <div class="contact-card reveal">
+      <div class="contact-top">
+        <h2 class="section-title center">Let's Build Something Reliable</h2>
+        <p class="contact-lead">Open to Cloud, DevOps and backend internship opportunities. Reach out anytime.</p>
+        <div class="contact-grid">
+          <a class="contact-item" href="mailto:varunkumar.sn2024cce@sece.ac.in"><span class="ci-label">Email</span><span class="ci-value">varunkumar.sn2024cce@sece.ac.in</span></a>
+          <a class="contact-item" href="tel:+919965778080"><span class="ci-label">Phone</span><span class="ci-value">+91 9965778080</span></a>
+          <div class="contact-item"><span class="ci-label">Location</span><span class="ci-value">Coimbatore, India</span></div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <label>Name<input type="text" name="name" placeholder="Enter your name" required /></label>
+          <label>Email<input type="email" name="email" placeholder="Enter your email" required /></label>
+          <label>Message<textarea name="message" rows="5" placeholder="Tell me about the opportunity" required></textarea></label>
+          <button class="btn btn-gradient full" type="submit">Send Message <span class="arrow">↗</span></button>
+        </form>
+      </div>
+
+      <footer class="footer">
+        <div class="foot-brand">
+          <a class="brand" href="#top"><span class="brand-mark">VK</span><span class="brand-name">Varun Kumar S N</span></a>
+          <p>Aspiring Cloud &amp; DevOps Engineer building reliable pipelines, containers and backend services.</p>
+          <div class="socials">
+            <a href="https://www.linkedin.com/in/varunkumar-sn05/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.3-.02-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21H9z"/></svg></a>
+            <a href="https://github.com/VarunKumar-005" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg></a>
+            <a href="mailto:varunkumar.sn2024cce@sece.ac.in" aria-label="Email"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+          </div>
+        </div>
+        <div class="foot-cols">
+          <div><h4>Navigation</h4><a href="#top">Home</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a></div>
+          <div><h4>More</h4><a href="#education">Education</a><a href="#achievements">Achievements</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></div>
+        </div>
+      </footer>
+      <div class="foot-bottom">© <span id="year">2026</span> Varun Kumar S N · Coimbatore, India</div>
+    </div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
